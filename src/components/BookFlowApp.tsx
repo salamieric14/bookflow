@@ -448,7 +448,7 @@ export function BookFlowApp() {
                         placeholder="Your full name"
                         value={customerName}
                         onChange={(e) => setCustomerName(e.target.value)}
-                        className="w-full rounded-2xl border border-black/[0.1] bg-[#f5f5f7] px-3.5 py-2.5 text-sm dark:border-white/[0.12] dark:bg-[#1c202c] dark:text-white"
+                        className="w-full rounded-2xl border border-black/[0.12] bg-[#f5f5f7] px-3.5 py-2.5 text-sm text-[#1d1d1f] placeholder:text-[#6e6e73] dark:border-white/[0.12] dark:bg-[#1c202c] dark:text-white dark:placeholder:text-[#86868b]"
                       />
                       <input
                         required
@@ -456,14 +456,14 @@ export function BookFlowApp() {
                         placeholder="Your email"
                         value={customerEmail}
                         onChange={(e) => setCustomerEmail(e.target.value)}
-                        className="w-full rounded-2xl border border-black/[0.1] bg-[#f5f5f7] px-3.5 py-2.5 text-sm dark:border-white/[0.12] dark:bg-[#1c202c] dark:text-white"
+                        className="w-full rounded-2xl border border-black/[0.12] bg-[#f5f5f7] px-3.5 py-2.5 text-sm text-[#1d1d1f] placeholder:text-[#6e6e73] dark:border-white/[0.12] dark:bg-[#1c202c] dark:text-white dark:placeholder:text-[#86868b]"
                       />
                       <textarea
                         rows={2}
                         placeholder="Project notes (optional)"
                         value={notes}
                         onChange={(e) => setNotes(e.target.value)}
-                        className="w-full rounded-2xl border border-black/[0.1] bg-[#f5f5f7] px-3.5 py-2.5 text-sm dark:border-white/[0.12] dark:bg-[#1c202c] dark:text-white"
+                        className="w-full rounded-2xl border border-black/[0.12] bg-[#f5f5f7] px-3.5 py-2.5 text-sm text-[#1d1d1f] placeholder:text-[#6e6e73] dark:border-white/[0.12] dark:bg-[#1c202c] dark:text-white dark:placeholder:text-[#86868b]"
                       />
 
                       {errorMsg && (
